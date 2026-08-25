@@ -68,7 +68,7 @@ User Question: {question}
 Grounded Answer:"""
 
     try:
-        model_name = settings.GEMINI_MODEL or "gemini-1.5-flash"
+        model_name = settings.GEMINI_MODEL or "gemini-3.6-flash"
         logger.info(f"Calling Google Gemini API ({model_name}) for query RAG response...")
         model = genai.GenerativeModel(model_name)
         response = model.generate_content(prompt)

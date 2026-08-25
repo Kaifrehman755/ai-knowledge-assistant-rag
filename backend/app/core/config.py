@@ -23,7 +23,7 @@ class Settings(BaseSettings):
 
     # Gemini configuration
     GEMINI_API_KEY: str = ""
-    GEMINI_MODEL: str = "gemini-1.5-flash"
+    GEMINI_MODEL: str = "gemini-3.6-flash"
 
     # MongoDB Configuration
     MONGODB_URI: str = "mongodb://localhost:27017/rag_database"

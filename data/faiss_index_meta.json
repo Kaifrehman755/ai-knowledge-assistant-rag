@@ -1,506 +1,90 @@
 [
   {
-    "chunk_id": "fed4ed65-e77e-4455-b26a-f6ec8f0d0133_0",
-    "document_id": "fed4ed65-e77e-4455-b26a-f6ec8f0d0133",
+    "chunk_id": "59888f3f-00a8-4853-9143-e5398475f82c_0",
+    "document_id": "59888f3f-00a8-4853-9143-e5398475f82c",
     "filename": "novatech_facts.txt",
     "file_type": "txt",
     "text": "Company Name: NovaTech\nFounded: 2018\nHeadquarters: Delhi\nCEO: Rahul Sharma\nProduct: NovaAssist",
     "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_0",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_0",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "MULTI-DOCUMENT RAG CHATBOT\n\nProject Report\nSubmitted By: Kaif Rehman\nCourse: B.Tech CSE (AI & ML)\nProject Type: Generative AI / Retrieval-Augmented Generation (RAG) System\nTechnology Stack: Python, Streamlit, ChromaDB, Ollama, Llama3, Gemini, Groq, OpenAI, LangChain, Sentence Transformers",
+    "text": "Kaif Rehman\n +91-9719098378 | # kaifr672@gmail.com | ï kaif-rehman-2005 | § Kaifrehman755 |  kaif-Portfolio\nProfessional Summary\nResults-driven AI Full Stack Engineer specializing in building production-ready web applications by integrating Generative AI, Large\nLanguage Models (LLMs), and RAG with modern full-stack architectures.",
     "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_1",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_1",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "Project Title\nMulti-Document RAG Chatbot using Llama3, ChromaDB, and Semantic Search\n\nAbstract\nThe Multi-Document RAG Chatbot is an advanced AI-powered document question-answering system designed to handle multiple PDF\nuploads and deliver precise, citation-backed responses to user queries.",
-    "page_number": 2
+    "text": "Proficient in MERN Stack (MongoDB, Express.js,\nReact, Node.js), Python, FastAPI, and REST APIs to engineer scalable, high-performance end-to-end intelligent platforms.",
+    "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_2",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_2",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "Unlike traditional chatbots that rely on general knowledge, this\nsystem leverages Retrieval-Augmented Generation (RAG) to ground answers in the actual content of uploaded documents, ensuring\naccuracy, transparency, and reduced hallucinations. Core Components\n•\nDocument Ingestion: Users can upload multiple PDFs, which are parsed and chunked into semantically meaningful sections.",
-    "page_number": 2
+    "text": "Technical Skills\nProgramming Languages: Python, JavaScript, HTML, CSS, SQL\nWeb Technologies (MERN Stack): MongoDB, Express.js, React.js, Node.js, REST API, Webhooks\nAI / ML & Frameworks: Machine Learning, Generative AI, LLMs, RAG, LangChain, FastAPI, Flask\nDatabases & Developer Tools: MongoDB, SQL, ChromaDB, Git, GitHub, Postman, VS Code, Vercel, Render, n8n\nExperience\nData Science Intern\nJun 2026 – Present\nAthenura\nRemote\n– Engineered scalable data processing pipelines and predictive models usi",
+    "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_3",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_3",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "•\nEmbeddings: Text chunks are converted into dense vector representations using BGE embeddings, enabling semantic similarity\nsearch. •\nVector Database: ChromaDB stores embeddings and supports efficient retrieval of relevant document sections. •\nRetrieval Pipeline:\no Semantic Search: Identifies candidate chunks most relevant to the user’s query. o Cross Encoder Reranking: Refines retrieval results by scoring relevance at a deeper contextual level.",
-    "page_number": 2
+    "text": "ata processing pipelines and predictive models using Python, Pandas, and Scikit-learn for Data Science\nworkflows.",
+    "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_4",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_4",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "•\nAnswer Generation: Retrieved chunks are passed to LLMs (Llama3 via Olema) for natural language answer synthesis. o Fallback Models: Gemini, Groq, and OpenAI are integrated as backup providers to ensure robustness and availability. Key Features\n•\nMulti-Document Support: Handles multiple PDFs simultaneously, enabling cross-document reasoning. •\nCitation-Based Responses: Each answer includes references to the source document sections, enhancing trust and\nverifiability.",
-    "page_number": 3
+    "text": "– Developed automated data analytics modules and dynamic web dashboards with Plotly to extract actionable insights. – Optimized feature engineering techniques and data cleaning workflows to improve model performance across datasets. MERN Stack Intern\nJan 2026 – Apr 2026\nAnalyze Infotech\nLucknow, India\n– Architected responsive web applications utilizing React.js, Node.js, Express.js, and MongoDB database solutions.",
+    "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_5",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_5",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "•\nTransparency & Reliability: By grounding outputs in retrieved text, the system minimizes hallucinations and improves factual\naccuracy. •\nModel Flexibility: Supports multiple LLM backends, ensuring adaptability to different environments and performance needs. Technical Workflow\n1. Upload & Preprocessing → PDFs parsed, chunked, and embedded. 2. Storage → Embeddings stored in ChromaDB. 3. Query Handling → User question converted into embedding, matched against stored chunks. 4.",
-    "page_number": 3
+    "text": "– Built and secured asynchronous REST APIs with JWT authentication, middleware integration, and input validation. – Streamlined state management and optimized database queries to accelerate frontend rendering and backend efficiency. AI Winter Intern\nJan 2026 – Feb 2026\nMirai School of Technology\nRemote\n– Researched Generative AI architectures, prompt engineering strategies, and Retrieval-Augmented Generation (RAG).",
+    "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_6",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_6",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "4. Reranking → Cross Encoder refines retrieval results. 5. Answer Generation → LLM synthesizes response using top-ranked chunks. 6. Citation Output → Final answer includes references to document sources.",
-    "page_number": 3
+    "text": "– Implemented conversational full-stack prototype applications utilizing LLMs and vector retrieval mechanisms. – Evaluated Natural Language Processing (NLP) models to enhance semantic search and context retention in AI workflows. Projects\nMulti-Document Loan RAG Chatbot | LangChain, ChromaDB, FastAPI, LLM\nGitHub\n– Built an enterprise Retrieval-Augmented Generation (RAG) chatbot leveraging LangChain and ChromaDB vector database.",
+    "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_7",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_7",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "Introduction\nProblem Statement\nOrganizations accumulate vast amounts of information in the form of PDF documents — including reports, policies, contracts,\nmanuals, and research papers. Retrieving specific information from these documents is often manual, time-consuming, and errorprone. Traditional keyword search fails to capture semantic meaning, while general-purpose chatbots risk hallucinations by relying on\nexternal knowledge instead of the actual documents.",
-    "page_number": 4
+    "text": "– Implemented vector embeddings and high-performance document retrieval pipelines via FastAPI to query policy assets. Lost and Found System | MERN Stack, Express.js, React.js, MongoDB\nGitHub\n– Developed a full-stack platform enabling users to report, search, and claim missing belongings with real-time status updates. – Designed RESTful backend microservices with Node.js and Express.js, backed by MongoDB for efficient document queries.",
+    "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_8",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_8",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "The Multi-Document RAG Chatbot addresses this challenge by enabling users to upload multiple PDFs and query them in natural\nlanguage. The system retrieves relevant document sections using semantic search and reranking, then generates answers grounded\nin the uploaded content. This ensures that responses are accurate, transparent, and citation-backed. Objectives (Expanded)\n1. Build an Intelligent Document Assistant\no Provide contextual, domain-specific answers based only on uploaded documents.",
-    "page_number": 4
+    "text": "Flight Fare Prediction using Machine Learning | Random Forest, Flask\nGitHub\n– Developed a Machine Learning regression model using Random Forest to predict ticket prices based on historical routes. – Deployed the predictive engine via an interactive Flask web application for real-time price estimation and API integration.",
+    "page_number": 1
   },
   {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_9",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
+    "chunk_id": "d377d255-76a9-45c7-8e7f-ca35752e682a_9",
+    "document_id": "d377d255-76a9-45c7-8e7f-ca35752e682a",
+    "filename": "Kaif_Rehman_Resume.pdf",
     "file_type": "pdf",
-    "text": "o Support enterprise use cases such as compliance checks, contract review, and research assistance. 2. Support Multiple PDF Documents\no Allow simultaneous ingestion of multiple files. o Enable cross-document reasoning (e.g., comparing policies across different reports). 3. Perform Semantic Document Search\no Use BGE embeddings to represent document chunks in vector space. o Store embeddings in ChromaDB for efficient retrieval.",
-    "page_number": 4
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_10",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Apply Cross Encoder reranking to refine search results for higher relevance. 4. Generate Citation-Based Answers\no Each response includes references to the source document sections. o Citations improve trust, auditability, and user confidence. o Example: “According to Section 3.2 of Policy.pdf…”\n5. Reduce Hallucination Using RAG\no Answers are grounded in retrieved text, not general model knowledge. o Retrieval-Augmented Generation (RAG) ensures factual consistency.",
-    "page_number": 5
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_11",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Fallback models (Gemini, Groq, OpenAI) provide robustness without sacrificing grounding. 6. Provide an Interactive User Interface\no Simple upload mechanism for PDFs. o Intuitive query box for natural language questions. o Display of answers with inline citations and expandable source previews. Citation-Based Response Workflow\n1. User Query → Natural language input. 2. Semantic Retrieval → Relevant chunks retrieved from ChromaDB. 3. Reranking → Cross Encoder ensures top-ranked relevance. 4.",
-    "page_number": 5
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_12",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "4. LLM Answer Generation → Llama3 (via Ollama) synthesizes response.",
-    "page_number": 5
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_13",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "5. Citation Integration → Retrieved chunk IDs mapped back to source PDFs. 6. Final Output → Answer + citations (e.g., “See Contract.pdf, Clause 5.1”). Problem Statement & Objectives\nProblem Statement\nTraditional document search methods rely heavily on keyword matching, which often fails to capture the semantic meaning of queries. Users are forced to manually read through lengthy documents such as contracts, policies, manuals, and research papers to locate\nspecific information.",
-    "page_number": 6
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_14",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "This process is inefficient, error-prone, and time-consuming. While Large Language Models (LLMs) can generate fluent answers, they are prone to hallucinations when they lack access to private\norganizational documents. This makes them unreliable for enterprise use cases where factual accuracy and source transparency are\ncritical.",
-    "page_number": 6
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_15",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "The proposed solution integrates semantic retrieval techniques with LLMs to ensure that answers are generated only from uploaded\ndocuments, thereby improving accuracy, reducing hallucinations, and providing citation-backed responses for trust and verifiability. Objectives (Expanded)\n1. Upload Multiple PDF Documents\no Enable users to ingest multiple files simultaneously. o Support cross-document reasoning (e.g., comparing clauses across contracts). 2.",
-    "page_number": 6
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_16",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "2. Automatic Text Extraction\no Parse and chunk PDFs into semantically meaningful sections.",
-    "page_number": 6
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_17",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Handle diverse document formats (reports, policies, manuals, research papers). 3. Generate Semantic Embeddings\no Use BGE embeddings to represent document chunks in vector space. o Capture semantic meaning beyond keyword matching. 4. Store Embeddings in ChromaDB\no Maintain a scalable, efficient vector database. o Support fast similarity search across large document collections. 5. Retrieve Relevant Document Chunks\no Perform semantic search to identify candidate chunks.",
-    "page_number": 7
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_18",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Apply Cross Encoder reranking for improved relevance scoring. 6. Generate Accurate Responses\no Use LLMs (Llama3 via Ollama) to synthesize natural language answers. o Integrate fallback models (Gemini, Groq, OpenAI) for robustness. 7. Display Document Citations\no Provide inline references to source documents. o Example: “According to Section 4.2 of Policy.pdf…”\no Improve transparency, auditability, and user trust. 8. Reduce Hallucinations Using RAG",
-    "page_number": 7
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_19",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Ground answers in retrieved text rather than general model knowledge. o Ensure factual consistency by combining retrieval with generation. 9. Provide an Interactive User Interface\no Simple PDF upload mechanism. o Intuitive query box for natural language questions. o Display answers with citations and expandable source previews. 10. Enterprise Readiness\no Support compliance, legal review, research, and knowledge management.",
-    "page_number": 8
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_20",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Ensure scalability and adaptability across different organizational domains. Citation-Based Response Workflow\n1. User Query → Natural language input. 2. Semantic Retrieval → Relevant chunks retrieved from ChromaDB. 3. Reranking → Cross Encoder ensures top-ranked relevance. 4. LLM Answer Generation → Synthesized response using retrieved chunks. 5. Citation Integration → Map retrieved chunks back to source PDFs. 6. Final Output → Answer + citations (e.g., “See Contract.pdf, Clause 5.1”).",
-    "page_number": 8
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_21",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "4. System Architecture",
-    "page_number": 9
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_22",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Technologies Used\nProgramming Language\n•\nPython\no Chosen for its rich ecosystem of AI/ML libraries, strong community support, and seamless integration with data\nprocessing and web frameworks. o Provides flexibility for both backend logic and integration with external APIs. Frameworks\n•\nStreamlet\no Used for building the interactive user interface. o Provides a lightweight, fast way to create dashboards and document Q&A interfaces. o Supports file uploads, query input, and citation display.",
-    "page_number": 10
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_23",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nLang Chain\no Orchestrates the RAG pipeline (retrieval + generation). o Handles chaining of document ingestion, embedding, retrieval, reranking, and LLM calls. o Provides modularity for plugging in different models and retrievers. •\nLang Graph\no Extends Lang Chain with agentic workflows. o Enables graph-based orchestration of multiple tools (retrievers, rerankers, LLMs).",
-    "page_number": 10
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_24",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Useful for complex multi-step reasoning and fallback logic across LLM providers. Vector Database\n•\nChroma DB\no Stores semantic embeddings of document chunks. o Provides efficient similarity search for large-scale document collections. o Supports metadata storage (e.g., document name, section ID) for citation mapping. Embedding Model\n•\nBAAI/bge-large-en-v1.5\no A state-of-the-art embedding model optimized for semantic search.",
-    "page_number": 11
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_25",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Converts text chunks into dense vectors that capture meaning beyond keywords. o Ensures high-quality retrieval for complex queries. Reranked\n•\nCross Encoder MS MARCO MiniLM\no Reracks retrieved chunks by scoring query–document relevance. o Improves precision by filtering out semantically weak matches. o Ensures that the top results passed to the LLM are contextually accurate. LLM Providers\n•\nLlama3 (via Ollama) → Primary model for answer generation.",
-    "page_number": 11
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_26",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nGemini, Groq, OpenAI → Integrated as fallback providers to ensure robustness, scalability, and performance diversity. •\nFallback Logic: If one provider fails or produces weak results, another can be invoked seamlessly. Libraries\n•\nSentence Transformers → For embeddings and reranking. •\nPeeped → For PDF parsing and text extraction. •\nRequests → For API calls to external services. •\ndoting → For environment variable management (API keys, configs).",
-    "page_number": 12
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_27",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nNumPy & Pandas → For data handling, preprocessing, and analytics. End-to-End Workflow\n1. PDF Upload → User uploads multiple documents via Streamlit UI. 2. Text Extraction → Peeped parses and chunks text. 3. Embedding Generation → BGE model converts chunks into vectors. 4. Storage → Chroma DB stores embeddings + metadata. 5. Semantic Retrieval → Query embedding matched against stored vectors. 6. Reranking → Cross Encoder refines top results. 7.",
-    "page_number": 12
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_28",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Reranking → Cross Encoder refines top results. 7. Answer Generation → LLM synthesizes response using retrieved chunks. 8. Citation Mapping → Chunks linked back to source PDFs. 9. UI Display → Streamlet shows answer + citations with expandable previews.",
-    "page_number": 12
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_29",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Major Features\nMulti-PDF Upload\n•\nSupports uploading multiple PDF documents simultaneously. •\nEnables cross-document reasoning, allowing the chatbot to answer queries that span across different files (e.g., comparing\nclauses in two contracts). Automatic Text Extraction\n•\nUses Peeped to parse and extract text from uploaded documents. •\nHandles diverse formats such as reports, policies, manuals, and research papers. •\nEnsures clean text preprocessing for downstream embedding.",
-    "page_number": 13
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_30",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Intelligent Text Chunking\n•\nSplits extracted text into semantically meaningful chunks (e.g., paragraphs or sections). •\nOptimized chunk size ensures balance between retrieval accuracy and LLM context window efficiency. Semantic Search\n•\nEmbeds text chunks using BAAI/bge-large-en-v1.5 embeddings. •\nStores embeddings in Chroma DB for efficient similarity search. •\nAllows natural language queries to retrieve semantically relevant content, not just keyword matches.",
-    "page_number": 13
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_31",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Citation-Based Answers\n•\nEvery response includes document citations pointing to the source section.",
-    "page_number": 13
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_32",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nExample: “According to Section 3.2 of Policy.pdf…”\n•\nImproves transparency, auditability, and user trust. Multi-Document Reasoning\n•\nCapable of synthesizing answers across multiple documents. •\nUseful for enterprise scenarios like compliance checks, research synthesis, and contract comparison. Cross Encoder Reranking\n•\nUses MS MARCO Minim Cross Encoder to rerank retrieved chunks. •\nEnsures that only the most contextually relevant passages are passed to the LLM.",
-    "page_number": 14
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_33",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nImproves precision and reduces noise in responses. Local Llama3 Support\n•\nIntegrates Llama3 via Ollama for local inference. •\nProvides privacy-friendly, offline capability for organizations with sensitive data. API Fallback System\n•\nSupports multiple LLM providers: Gemini, Groq, OpenAI. •\nEnsures robustness and availability if the primary model fails. •\nImplements fallback logic for seamless user experience. Guardrails\n•\nImplements safety checks to prevent hallucinations.",
-    "page_number": 14
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_34",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nRestricts answers to retrieved document content. •\nCan enforce domain-specific rules (e.g., compliance guardrails). Chat History\n•\nMaintains conversational context across multiple queries. •\nAllows users to refine or follow up on previous questions. •\nSupports session-based knowledge continuity. System Status Dashboard\n•\nProvides real-time monitoring of system health. •\nDisplays metrics such as query latency, retrieval accuracy, and LLM usage. •\nUseful for administrators and developers.",
-    "page_number": 15
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_35",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nUseful for administrators and developers. Clear Vector Database\n•\nOption to reset or clear Chroma DB embeddings. •\nEnsures fresh indexing when documents are updated or replaced. •\nPrevents outdated information from influencing responses. Document Statistics\n•\nGenerates metadata insights such as:\no Number of documents uploaded\no Chunk count per document",
-    "page_number": 15
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_36",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Embedding coverage and retrieval performance\n•\nHelps users understand the scope of their knowledge base. Responsive Premium UI\n•\nBuilt with Streamlet, offering a clean and interactive interface. •\nFeatures:\no Drag-and-drop PDF upload\no Query input box with autocomplete\no Expandable citation previews\no Dark/light mode for accessibility\n•\nDesigned for both desktop and mobile responsiveness. End-to-End User Experience\n1. Upload PDFs → Drag-and-drop multiple files. 2.",
-    "page_number": 16
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_37",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Upload PDFs → Drag-and-drop multiple files. 2. Automatic Processing → Text extraction + chunking + embedding. 3. Query Input → User asks a natural language question. 4. Semantic Retrieval + Reranking → Relevant chunks identified. 5. LLM Answer Generation → Synthesized response grounded in documents. 6. Citation Display → Inline references with expandable previews. 7. Dashboard & History → Track system status and revisit past queries.",
-    "page_number": 16
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_38",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Implementation\nImplementation Workflow\nStep 1: Upload PDF Documents\n•\nUsers upload one or more PDFs via the Streamlit UI. •\nMetadata such as filename, upload timestamp, and user ID is captured. Step 2: Extract Document Text\n•\nUse Peeped to parse and extract raw text. •\nHandles multi-page documents and structured layouts. •\nOptional OCR integration for scanned PDFs. Step 3: Clean Extracted Content\n•\nRemove headers, footers, and formatting artifacts.",
-    "page_number": 17
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_39",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nNormalize whitespace, punctuation, and encoding. •\nEnsure clean text for embedding and retrieval. Step 4: Generate Metadata\n•\nAssign metadata to each chunk:\no Document name\no Page number",
-    "page_number": 17
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_40",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Section ID\no Upload timestamp\n•\nMetadata stored alongside embeddings in Chroma DB. Step 5: Split Text into Chunks\n•\nApply intelligent text chunking:\no Split by semantic boundaries (paragraphs, sections). o Maintain overlap between chunks for context preservation. •\nOptimized chunk size balances retrieval accuracy and LLM context window. Step 6: Generate Embeddings\n•\nUse BAAI/bge-large-en-v1.5 to convert chunks into dense vectors. •\nEmbeddings capture semantic meaning beyond keywords.",
-    "page_number": 18
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_41",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Step 7: Store Vectors Inside ChromaDB\n•\nInsert embeddings + metadata into ChromaDB. •\nEnables scalable similarity search with low latency. Step 8: Retrieve Relevant Chunks\n•\nConvert user query into an embedding. •\nPerform semantic search in Chroma DB. •\nApply Cross Encoder MS MARCO MiniLM reranking for precision.",
-    "page_number": 18
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_42",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nSelect top-ranked chunks for answer generation. Step 9: Generate Answers Using LLM\n•\nPass retrieved chunks to Llama3 (via Ollama) for synthesis. •\nFallback models (Gemini, Grow, OpenAI) ensure robustness. •\nResponses grounded in retrieved text reduce hallucinations. Step 10: Display Citations\n•\nMap retrieved chunks back to their source documents. •\nShow inline references in the UI (e.g., “See Contract.pdf, Clause 5.1”). •\nProvide expandable previews so users can verify the source.",
-    "page_number": 19
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_43",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nEnhances trust, transparency, and auditability. Results\nOutput\nThe Multi-Document RAG Chatbot successfully:\n•\nReads multiple PDF documents → Handles ingestion of diverse files such as reports, contracts, and manuals. •\nRetrieves relevant document chunks → Uses semantic search and reranking to identify the most contextually accurate\npassages. •\nGenerates accurate answers → Synthesizes responses grounded in retrieved text, minimizing hallucinations.",
-    "page_number": 19
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_44",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nDisplays citations → Provides inline references to source documents, improving transparency and trust. •\nUses local Llama3 through Ollama → Ensures privacy by running inference locally without exposing sensitive data. •\nFalls back to Gemini, Groq, or OpenAI if required → Guarantees robustness and availability with multiple LLM providers. Advantages\n1. Fast Retrieval\no Powered by ChromaDB vector search, enabling low-latency retrieval even across large document collections.",
-    "page_number": 20
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_45",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Optimized embeddings ensure quick response times for complex queries. 2. Accurate Answers\no Answers are grounded in actual document content, not general model knowledge. o Cross Encoder reranking improves precision by filtering out weak matches. 3. Less Hallucination\no Retrieval-Augmented Generation (RAG) ensures responses are factually consistent. o Guardrails restrict answers to retrieved chunks, reducing fabricated information. 4.",
-    "page_number": 20
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_46",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "4. Supports Large Document Collections\no Scalable architecture with ChromaDB allows handling of thousands of documents. o Metadata tagging enables efficient citation mapping and document management. 5. Easy to Use\no Streamlit UI provides drag-and-drop PDF upload, query input, and citation display.",
-    "page_number": 20
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_47",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Responsive design ensures accessibility across desktop and mobile devices. 6. Privacy Through Local LLM\no Running Llama3 via Ollama locally ensures sensitive organizational data never leaves the system. o Enterprises benefit from compliance-friendly deployment without reliance on external APIs. Challenges\n1. Llama3 Configuration with Ollama\no Setting up Llama3 locally requires careful environment configuration. o Dependency management, GPU compatibility, and resource allocation can be complex.",
-    "page_number": 21
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_48",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Ensuring smooth integration with the retrieval pipeline is a key technical hurdle. 2. API Integration\no Managing multiple fallback providers (Gemini, Groq, OpenAI) introduces complexity. o Requires robust error handling, load balancing, and failover logic. o Maintaining consistent response formatting across providers is challenging. 3. Large Embedding Generation Time\no Generating embeddings for large documents is computationally expensive.",
-    "page_number": 21
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_49",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o BGE embeddings, while accurate, demand significant GPU/CPU resources. o Optimization strategies (batching, caching, parallelization) are needed.",
-    "page_number": 21
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_50",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "4. Chroma DB Management\no Scaling vector storage for thousands of documents requires careful indexing. o Clearing outdated embeddings and refreshing metadata can be resource-heavy. o Database optimization is critical for low-latency retrieval. 5. Citation Validation\no Ensuring citations map correctly to document sections is non-trivial. o Requires robust metadata tagging and validation pipelines. o Misaligned citations can reduce user trust and transparency. 6.",
-    "page_number": 22
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_51",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "6. Multi-Document Reasoning\no Synthesizing answers across multiple PDFs is complex. o Requires advanced orchestration to merge context from different sources. o Balancing relevance across documents without losing precision is a challenge. Future Scope\n1. OCR Support\no Extend capability to parse scanned PDFs and image-based documents. o Integrate OCR engines (e.g., Tesseract, EasyOCR) for text extraction. 2. Voice Interaction\no Add speech-to-text for queries and text-to-speech for responses.",
-    "page_number": 22
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_52",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Enable hands-free document Q&A for accessibility and convenience. 3. Multi-Language Support\no Expand embeddings and LLMs to handle multilingual documents. o Support queries in multiple languages for global enterprise adoption. 4. Authentication System\no Implement user login and role-based access control. o Ensure secure handling of sensitive organizational documents. 5. Cloud Deployment\no Deploy on Kubernetes/GKE or other cloud-native platforms.",
-    "page_number": 23
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_53",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "o Enable scalability, high availability, and enterprise-grade monitoring. 6. Mobile Application\no Provide Android/iOS apps for on-the-go document Q&A. o Sync with cloud storage for seamless access to documents.",
-    "page_number": 23
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_54",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "Conclusion\nThe Multi-Document RAG Chatbot demonstrates how Retrieval-Augmented Generation (RAG) can transform document intelligence\nby providing accurate, trustworthy, and citation-backed answers directly from uploaded PDFs. By integrating semantic search,\nvector databases, reranking, and Large Language Models (LLMs), the system minimizes hallucinations and ensures transparency in\nresponses.",
-    "page_number": 24
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_55",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "This project offers a scalable and efficient solution for document understanding, bridging the gap between static information storage\nand dynamic knowledge retrieval. Its ability to handle multiple documents, generate semantic embeddings, and provide citation-based\nanswers makes it highly applicable across diverse domains:\n•\nEducation → Assisting students and researchers in extracting insights from academic papers. •\nFinance → Analysing reports, contracts, and compliance documents.",
-    "page_number": 24
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_56",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "•\nHealthcare → Supporting medical professionals in retrieving guidelines and research findings. •\nLegal Services → Reviewing contracts, case files, and policies with citation-backed clarity. •\nResearch & Enterprise Knowledge Management → Enabling organizations to unlock value from large document repositories.",
-    "page_number": 24
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_57",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "By combining local privacy-preserving inference (Llama3 via Ollama) with fallback APIs (Gemini, Groq, OpenAI), the chatbot\nbalances security, robustness, and scalability, making it enterprise-ready and adaptable to future enhancements. References\n1. Python Documentation – https://docs.python.org/\no Official reference for Python programming language, covering syntax, libraries, and modules used in this project. 2.",
-    "page_number": 24
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_58",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "2. Streamlet Documentation – https://streamlit.io/\no Framework used for building the interactive user interface, enabling PDF uploads, query input, and citation display.",
-    "page_number": 24
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_59",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "3. Lang Chain Documentation – https://python.langchain.com/\no Provides orchestration tools for building RAG pipelines, integrating retrieval, reranking, and LLMs. 4. Lang Graph Documentation – https://www.langchain.com/langgraph\no Extends LangChain with graph-based orchestration for complex workflows and multi-agent reasoning. 5. Chroma DB Documentation – https://docs.trychroma.com/\no Vector database used for storing embeddings and enabling efficient semantic search. 6.",
-    "page_number": 25
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_60",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "6. Sentence Transformers – https://www.sbert.net/\no Library for generating embeddings and reranking using models like BAAI/bge-large-en-v1.5 and MS MARCO MiniLM\nCross Encoder. 7. Peeped Documentation – https://pypdf.readthedocs.io/\no Library for parsing and extracting text from PDF documents. 8. Olema Documentation – https://ollama.ai/\no Platform for running Llama3 locally, ensuring privacy and offline inference. 9. Grow Documentation – https://groq.com/\n10.",
-    "page_number": 25
-  },
-  {
-    "chunk_id": "7f6ec610-7963-4397-838d-5c6472449801_61",
-    "document_id": "7f6ec610-7963-4397-838d-5c6472449801",
-    "filename": "MULTI-DOCUMENT_RAG_CHATBOTMULTI.pdf",
-    "file_type": "pdf",
-    "text": "9. Grow Documentation – https://groq.com/\n10. High-performance inference engine used as an additional fallback provider. Chroma DB Documentation – https://docs.trychroma.com/⁠\u0000\nOlema Documentation – https://ollama.com/⁠\u0000",
-    "page_number": 25
+    "text": "Education\nKhwaja Moinuddin Chishti Language University\nLucknow, India\nBachelor of Technology in Computer Science & Engineering (AI & ML) – CGPA: 8.13/10\n2022 – 2026\nCertifications\n• Lenovo AI Web Developer – Certificate Link\n• Oracle Cloud Infrastructure 2025 AI Foundations Associate – Certificate Link\n• Retrieval-Augmented Generation (RAG) – Udemy",
+    "page_number": 1
   }
 ]

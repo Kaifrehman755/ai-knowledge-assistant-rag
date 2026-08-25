@@ -13,7 +13,7 @@ FAISS (Facebook AI Similarity Search) is a library for efficient similarity sear
 Local embedding generation using Sentence Transformers (`all-MiniLM-L6-v2`) eliminates the need for paid API keys (like OpenAI Embeddings). It runs entirely local to the Python CPU container, making it completely free, private, and independent.
 
 ### Why Gemini?
-The Google Gemini API (specifically `gemini-1.5-flash`) offers a generous free tier, high processing speeds, and advanced context window capabilities, making it the perfect fit for developers deploying lightweight, free-tier prototypes.
+The Google Gemini API (specifically `gemini-3.6-flash`) offers a generous free tier, high processing speeds, and advanced context window capabilities, making it the perfect fit for developers deploying lightweight, free-tier prototypes.
 
 ### Why MongoDB?
 MongoDB stores JSON-like document structures naturally. Storing structured text chunks and document metadata fields (filename, upload date, status logs) in MongoDB Atlas Free Tier is seamless and requires zero paid clusters.
@@ -64,7 +64,7 @@ Create a `.env` file in the root based on `.env.example`:
 | :--- | :--- | :--- |
 | `ENVIRONMENT` | Run environment | `development` / `production` |
 | `GEMINI_API_KEY` | Google Generative AI API Key | `AIzaSy...` |
-| `GEMINI_MODEL` | Target Gemini Model | `gemini-1.5-flash` |
+| `GEMINI_MODEL` | Target Gemini Model | `gemini-3.6-flash` |
 | `MONGODB_URI` | Database connection URI | `mongodb://localhost:27017/rag_database` |
 | `MAX_UPLOAD_SIZE` | Hard cap file size upload (bytes) | `10485760` (10MB) |
 | `BACKEND_CORS_ORIGINS` | Permitted CORS URLs | `http://localhost:3000` |
