@@ -1,0 +1,34 @@
+# Python ignores
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.*.local
+
+# Node ignores
+node_modules/
+/frontend/.next/
+/frontend/out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vector Database and Upload storage
+/backend/data/
+/backend/uploads/
+faiss_index/
+*.index
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/

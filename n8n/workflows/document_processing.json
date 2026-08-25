@@ -1,0 +1,168 @@
+{
+  "name": "Document Ingestion Monitor",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "document-processing",
+        "options": {}
+      },
+      "id": "e9674843-ea37-4d7a-b9c1-5cd4ef6dcd42",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        250,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json[\"body\"][\"status\"]}}",
+              "value2": "processed"
+            }
+          ]
+        }
+      },
+      "id": "426be231-4c6e-44db-99e5-9d332616f7be",
+      "name": "Check Status",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        450,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "log_message",
+              "value": "=Success: Document '{{$node[\"Webhook\"].json[\"body\"][\"filename\"]}}' (ID: {{$node[\"Webhook\"].json[\"body\"][\"document_id\"]}}) was successfully parsed, chunked, and FAISS-indexed."
+            },
+            {
+              "name": "log_status",
+              "value": "processed"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "ef28d6c7-31a8-4ce6-a7fe-8cfa63a24177",
+      "name": "Set Success Data",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        700,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "log_message",
+              "value": "=Failure: Document '{{$node[\"Webhook\"].json[\"body\"][\"filename\"]}}' (ID: {{$node[\"Webhook\"].json[\"body\"][\"document_id\"]}}) failed ingestion. Error: {{$node[\"Webhook\"].json[\"body\"][\"error_message\"]}}"
+            },
+            {
+              "name": "log_status",
+              "value": "failed"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "45dbece3-3928-4ce5-b7fe-9d9283f21132",
+      "name": "Set Failure Data",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        700,
+        420
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "3be9d3c2-d3a9-4672-bf91-c9629b35e022",
+      "name": "Success Logging",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        950,
+        180
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "1be6d3d9-a472-46fa-bf0a-d9b68c35e988",
+      "name": "Failure Logging",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        950,
+        420
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Check Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Status": {
+      "main": [
+        [
+          {
+            "node": "Set Success Data",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Set Failure Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Success Data": {
+      "main": [
+        [
+          {
+            "node": "Success Logging",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Failure Data": {
+      "main": [
+        [
+          {
+            "node": "Failure Logging",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {},
+  "id": 1
+}
